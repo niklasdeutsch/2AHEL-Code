@@ -1,34 +1,48 @@
 #include <stdio.h>
 
-int main() {
-
-    const char secret[] = "TestTest";
-    const int len = sizeof(secret) - 1;
-    char guessed[len];
-    char guess;
+int countHits(const char secret[], const char guess, const int len, char* guessed) {
     int hits = 0;
-
-    for (int i = 0; i < len; i++) {
-        guessed[i] = '_';
-    }
-
-    printf("Rate einen Buchstaben: ");
-
-    if (scanf("%c", &guess) != 1) {
-        printf("Ungültige eingabe!\n");
-        return 1;
-    }
-
     for (int i = 0; i < len; i++) {
         if ((secret[i]) == guess) {
             hits++;
             guessed[i] = guess;
         }
     }
+    return hits;
+}
+
+int main() {
+
+    const char secret[] = "TestTest";
+    const int len = sizeof(secret) - 1;
+    char guessed[len];
 
     for (int i = 0; i < len; i++) {
-        printf("%c ", guessed[i]);
+        guessed[i] = '_';
     }
-    printf("\nTreffer: %d\n", hits);
-    return 0;
+
+    char guess;
+    int tries;
+
+    printf("Wie viele Versuche willst du haben?\n");
+    scanf("%d", &tries);
+    if (tries < len) {
+        tries = len;
+    }
+
+    for (; tries > 0; tries--, printf("Versuche: %d", tries)) {
+        printf("Rate einen Buchstaben: ");
+        scanf("%c", &guess);
+
+        printf("\nTreffer: %d\n", countHits(secret, guess, len, guessed));
+
+        for (int i = 0; i < len; i++) {
+        printf("%c ", guessed[i]);
+
+        }
+
+    }
+
+return 0;    
+    
 }
