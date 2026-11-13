@@ -1,0 +1,56 @@
+Kundenauftrag: Spritkosten-Rechner für unsere Fahrgemeinschaft
+
+1. Ausgangssituation
+
+Hallo! Ich arbeite in einem Büro am Stadtrand und fahre jeden Arbeitstag mit zwei Kollegen gemeinsam zur Arbeit. Wir wechseln uns beim Fahren ab. Am Monatsende wollen wir die Spritkosten fair aufteilen, aber bisher rechnen wir das immer mühsam mit Zettel und Taschenrechner aus, und jedes Mal gibt es Diskussionen, weil sich jemand verrechnet hat.
+
+2. Mein Anliegen
+
+Ich hätte gerne ein kleines Programm, das mir die Rechnerei abnimmt. Es soll mir sagen, was die gemeinsamen Fahrten im Monat insgesamt an Sprit kosten und wie viel jeder Mitfahrer dazu beitragen muss. Das Programm soll einfach zu bedienen sein, denn ich bin kein Computerexperte.
+
+3. Gewünschte Funktionen
+
+Das Programm soll berechnen, wie viel Sprit für unsere Strecke im Monat verbraucht wird.
+Daraus soll es die gesamten Spritkosten für den Monat ermitteln.
+Außerdem soll es ausrechnen, wie viel jede Person bezahlen muss, wenn wir die Kosten gleichmäßig aufteilen.
+Wenn ich offensichtlich Unsinn eingebe (zum Beispiel eine negative Strecke oder null Personen), soll das Programm freundlich darauf hinweisen und nichts Falsches berechnen.
+
+4. Bedienung
+
+Ich möchte dem Programm folgende Angaben geben können:
+
+Wie viele Kilometer der einfache Weg zur Arbeit lang ist
+An wie vielen Tagen im Monat wir gefahren sind (Hin- und Rückfahrt zählen dabei als ein Arbeitstag)
+Wie viel Liter Sprit das Auto auf 100 Kilometer verbraucht
+Was ein Liter Sprit aktuell kostet
+Wie viele Personen im Auto mitfahren (den Fahrer mitgerechnet)
+
+Als Ergebnis möchte ich übersichtlich sehen:
+
+Die gefahrenen Kilometer im ganzen Monat
+Den Spritverbrauch in Litern
+Die gesamten Spritkosten in Euro
+Den Betrag, den jede Person zahlen muss
+
+Alle Geldbeträge sollen in Euro und mit zwei Nachkommastellen angezeigt werden.
+
+5. Beispiel
+
+Unser Arbeitsweg ist 18 Kilometer lang. Im letzten Monat waren wir an 21 Tagen unterwegs. Das Auto verbraucht 7,5 Liter auf 100 Kilometer, der Sprit kostet 1,79 € pro Liter, und wir sind zu dritt.
+
+Ich erwarte dann sinngemäß diese Ausgabe:
+
+Gefahrene Kilometer im Monat: 756.00 km
+Spritverbrauch: 56.70 Liter
+Gesamtkosten: 101.49 Euro
+Kosten pro Person: 33.83 Euro
+
+6. Besondere Wünsche
+
+Es wäre schön, wenn die Fragen im Programm in verständlichem Deutsch gestellt werden, sodass auch meine Kollegen es ohne Erklärung benutzen können.
+Ich würde mich freuen, wenn ich nach einer Berechnung direkt eine weitere starten kann, ohne das Programm neu öffnen zu müssen. Zum Beispiel, wenn wir mal mit zwei statt drei Personen fahren und ich es vergleichen will.
+
+Vielen Dank, ich freue mich auf Ihre Umsetzung!
+
+Viele Grüße
+Thomas Berger
