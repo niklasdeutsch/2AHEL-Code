@@ -1,7 +1,33 @@
 #include <stdio.h>
 #include <stdlib.h>
 
+int strlenght(char *wort) {
+    int sz = 0;
+    for (; wort[sz] != '\0'; sz++)
+        ;
+    return sz;
+}
+
+int is_upper(char c) {
+    return (c >= 'A' && c <= 'Z');
+}
+
+is_lower(char c) {
+    return (c >= 'a' && c <= 'z');
+}
+
+char normalize(char c) {
+    if (!is_upper(c) && !is_lower(c)) {
+        return -1;
+    }
+    return c + ('a' - 'A');
+}
+
 int check(char *wort1, char *wort2, char c) {
+    if (strlenght(wort1) == 0 || strlenght(wort1) != strlenght(wort2)) {
+        return -1;
+    }
+
     for (int i = 0; wort1[i] != '\0'; i++) {
         if (wort1[i] == c) {
             wort2[i] = c;
@@ -19,13 +45,6 @@ char* init(int sz, char c) {
     return wort;
 }
 
-int strlenght(char *wort) {
-    int sz = 0;
-    for (; wort[sz] != '\0'; sz++)
-        ;
-    return sz;
-}
-
 void dump(char *wort) {
     for (int i = 0; wort[i] != '\0'; i++) {
         printf("%c ", wort[i]);
@@ -38,7 +57,7 @@ int main() {
     char *wort2 = init(strlenght(wort), '_');
 
     dump(wort2);
-    check(wort, wort2, 'O');
+    check(wort, wort2, O);
     dump(wort2);
 
     free(wort2);
