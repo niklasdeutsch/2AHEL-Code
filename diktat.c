@@ -20,7 +20,11 @@ char normalize(char c) {
     if (!is_upper(c) && !is_lower(c)) {
         return -1;
     }
-    return c + ('a' - 'A');
+    if (is_upper(c)) {
+        return c + ('a' - 'A');
+    }
+    else
+        return c;
 }
 
 int check(char *wort1, char *wort2, char c) {
